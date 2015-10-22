@@ -5,12 +5,12 @@
 
 ### com.android.support:support-v4:23.1.0
 ### com.android.support:appcompat-v7:23.1.0
-### com.android.support:recyclerview-v7:23.1.0'
-### com.android.support:cardview-v7:23.1.0'
-### com.android.support:design:23.1.0'
-### com.android.support:support-annotations:23.1.0'
-### com.android.support:multidex:1.0.1'
-### com.google.android.gms:play-services-gcm:8.1.0'
+### com.android.support:recyclerview-v7:23.1.0
+### com.android.support:cardview-v7:23.1.0
+### com.android.support:design:23.1.0
+### com.android.support:support-annotations:23.1.0
+### com.android.support:multidex:1.0.1
+### com.google.android.gms:play-services-gcm:8.1.0
 
 ```
 /*
@@ -30,7 +30,7 @@
  */
 ```
 
-### com.mcxiaoke.volley:library:1.0.18'
+### com.mcxiaoke.volley:library:1.0.19
 
 ```
 Copyright (C) 2014 Xiaoke Zhang
@@ -49,7 +49,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### com.google.code.gson:gson:2.3.1'
+### com.google.code.gson:gson:2.4
 
 ```
 Copyright 2008 Google Inc. 
@@ -67,7 +67,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### de.hdodenhof:circleimageview:2.0.0'
+### de.hdodenhof:circleimageview:2.0.0
 ```
 Copyright 2014 - 2015 Henning Dodenhof
 
@@ -85,7 +85,7 @@ limitations under the License.
 
 ```
 
-### com.davemorrissey.labs:subsampling-scale-image-view:3.2.0'
+### com.davemorrissey.labs:subsampling-scale-image-view:3.4.1
 ```
 Copyright 2015 David Morrissey,
  and licensed under the Apache License, Version 2.0. 
@@ -94,16 +94,16 @@ Star this project if you like it, and send a link to your project on GitHub
 or app in Google Play if you'd like me to add it to this page.
 ```
 
-### cn.leancloud.android:avoscloud-sdk:v3.8.1'
-### cn.leancloud.android:avoscloud-push:v3.8.1@aar'
+### cn.leancloud.android:avoscloud-sdk:v3.9
+### cn.leancloud.android:avoscloud-push:v3.9@aar'
 ### cn.leancloud.android:Java-WebSocket:1.2.0-leancloud'
-### cn.leancloud.android:avoscloud-statistics:v3.8.1@aar'
+### cn.leancloud.android:avoscloud-statistics:v3.9@aar'
 ```
 
 ```
 
 
-### com.facebook.stetho:stetho:1.1.1'
+### com.facebook.stetho:stetho:1.2.0
 
 ```
 BSD License
@@ -138,11 +138,11 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### com.squareup.picasso:picasso:2.5.2'
-### com.squareup:otto:1.3.8'
-### com.squareup.retrofit:retrofit:2.0.0-beta2'
-### com.squareup.retrofit:converter-gson:2.0.0-beta2'
-### com.squareup.okhttp:okhttp:2.5.0'
+### com.squareup.picasso:picasso:2.5.2
+### com.squareup:otto:1.3.8
+### com.squareup.retrofit:retrofit:2.0.0-beta2
+### com.squareup.retrofit:converter-gson:2.0.0-beta2
+### com.squareup.okhttp:okhttp:2.5.0
 
 ```
 Copyright 2013 Square, Inc.
@@ -160,7 +160,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### com.github.darsh2:MultipleImageSelect:v0.0.3'
+### com.github.darsh2:MultipleImageSelect:v0.0.3
 ```
 Copyright 2015 Darshan Dorai
 
