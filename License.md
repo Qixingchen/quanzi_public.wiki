@@ -143,6 +143,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ### com.squareup.retrofit:retrofit:2.0.0-beta2
 ### com.squareup.retrofit:converter-gson:2.0.0-beta2
 ### com.squareup.okhttp:okhttp:2.5.0
+### com.squareup.retrofit:adapter-rxjava:2.0.0-beta2
 
 ```
 Copyright 2013 Square, Inc.
@@ -176,4 +177,22 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
+```
+
+### io.reactivex:rxandroid:1.0.1
+### compile 'io.reactivex:rxjava:1.0.14
+```
+Copyright 2013 Netflix, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+   http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 ```
