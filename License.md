@@ -180,7 +180,7 @@ limitations under the License.
 ```
 
 ### io.reactivex:rxandroid:1.0.1
-### compile 'io.reactivex:rxjava:1.0.14
+### io.reactivex:rxjava:1.0.14
 ```
 Copyright 2013 Netflix, Inc.
 
