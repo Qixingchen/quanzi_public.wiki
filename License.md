@@ -94,10 +94,10 @@ Star this project if you like it, and send a link to your project on GitHub
 or app in Google Play if you'd like me to add it to this page.
 ```
 
-### cn.leancloud.android:avoscloud-sdk:v3.9
-### cn.leancloud.android:avoscloud-push:v3.9@aar'
+### cn.leancloud.android:avoscloud-sdk:v3.10
+### cn.leancloud.android:avoscloud-push:v3.10@aar'
 ### cn.leancloud.android:Java-WebSocket:1.2.0-leancloud'
-### cn.leancloud.android:avoscloud-statistics:v3.9@aar'
+### cn.leancloud.android:avoscloud-statistics:v3.10@aar'
 ```
 
 ```
