@@ -10,7 +10,8 @@
 ### com.android.support:design:23.1.0
 ### com.android.support:support-annotations:23.1.0
 ### com.android.support:multidex:1.0.1
-### com.google.android.gms:play-services-gcm:8.1.0
+### com.android.support:percent:23.1.0
+### com.google.android.gms:play-services-gcm:8.3.0
 
 ```
 /*
@@ -95,9 +96,9 @@ or app in Google Play if you'd like me to add it to this page.
 ```
 
 ### cn.leancloud.android:avoscloud-sdk:v3.10
-### cn.leancloud.android:avoscloud-push:v3.10@aar'
-### cn.leancloud.android:Java-WebSocket:1.2.0-leancloud'
-### cn.leancloud.android:avoscloud-statistics:v3.10@aar'
+### cn.leancloud.android:avoscloud-push:v3.10@aar
+### cn.leancloud.android:Java-WebSocket:1.2.0-leancloud
+### cn.leancloud.android:avoscloud-statistics:v3.10@aar
 ```
 
 ```
