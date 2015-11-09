@@ -4,7 +4,7 @@
 
 
 ###### com.android.support:support-v4:23.1.0
-###### com.android.support:support-v13:23.1.0
+###### com.android.support:preference-v7:23.1.0
 ###### com.android.support:appcompat-v7:23.1.0
 ###### com.android.support:recyclerview-v7:23.1.0
 ###### com.android.support:cardview-v7:23.1.0
