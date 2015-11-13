@@ -9,8 +9,9 @@
 #### 录音权限
 您不赋予录音权限后,将无法发送语音聊天
 ####储存权限
-您不赋予储存权限后,将无法拍摄照片.<br \>
-图片分享功能将继续可用,但部分早期应用可能不支持 [内容提供器](http://developer.android.com/reference/android/content/ContentProvider.html) 这些应用可能会不响应您的操作甚至闪退.
+您不赋予储存权限后<br \>
+拍摄照片功能将继续可用,不过您系统的相机必须支持 [内容提供器](http://developer.android.com/reference/android/content/ContentProvider.html),否则无法拍摄并可能导致相机应用闪退.<br \>
+图片分享功能将继续可用,但部分早期应用可能不支持内容提供器,这些应用可能会不响应您的操作甚至闪退.
 
 
 
@@ -21,9 +22,8 @@
 用于访问网路(例如登陆,拉取动态,聊天等)
 
 ### android.permission.WRITE_EXTERNAL_STORAGE 写入外置储存卡
-写入的文件都将放置在应用的缓存目录,不会污染您的外置储存空间
-(Android 所有版本) 储存拍照时的临时文件
-(Android 6.0 可选) 储存图片分享时的临时文件
+写入的文件都将放置在应用的缓存目录,不会污染您的外置储存空间<br \>
+(Android 6.0 可选) 储存拍照时的临时文件,储存图片分享时的临时文件
 
 ### android.permission.READ_EXTERNAL_STORAGE 读取外置储存卡
 读取选择拍照后的结果
@@ -48,7 +48,7 @@
 仅在个人设置->获取位置中使用,获取您所在的城市
 
 ### android.permission.READ_CONTACTS 读取联系人
-在圈子空间->邀请好友 及 新建圈子->邀请好友时使用
+在圈子空间->邀请好友 及 新建圈子->邀请好友时使用<br \>
 用于邀请您通讯录内的好友,通讯录即传即用,我们不会储存您的通讯录
 
 ### android.permission.VIBRATE 控制震动
