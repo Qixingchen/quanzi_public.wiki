@@ -3,15 +3,14 @@
 >All right reserved
 
 
-###### com.android.support:support-v4:23.1.0
-###### com.android.support:preference-v7:23.1.0
-###### com.android.support:appcompat-v7:23.1.0
-###### com.android.support:recyclerview-v7:23.1.0
-###### com.android.support:cardview-v7:23.1.0
-###### com.android.support:design:23.1.0
-###### com.android.support:support-annotations:23.1.0
-###### com.android.support:multidex:1.0.1
-###### com.android.support:percent:23.1.0
+###### com.android.support:support-v4:23.1.1
+###### com.android.support:preference-v7:23.1.1
+###### com.android.support:appcompat-v7:23.1.1
+###### com.android.support:recyclerview-v7:23.1.1
+###### com.android.support:cardview-v7:23.1.1
+###### com.android.support:design:23.1.1
+###### com.android.support:support-annotations:23.1.1
+###### com.android.support:percent:23.1.1
 ###### com.google.android.gms:play-services-gcm:8.3.0
 
 ```
@@ -85,15 +84,6 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-```
-
-###### com.davemorrissey.labs:subsampling-scale-image-view:3.4.1
-```
-Copyright 2015 David Morrissey,
- and licensed under the Apache License, Version 2.0. 
-No attribution is necessary but it's very much appreciated. 
-Star this project if you like it, and send a link to your project on GitHub 
-or app in Google Play if you'd like me to add it to this page.
 ```
 
 ###### cn.leancloud.android:avoscloud-sdk:v3.10
