@@ -86,10 +86,10 @@ limitations under the License.
 
 ```
 
-###### cn.leancloud.android:avoscloud-sdk:v3.10
-###### cn.leancloud.android:avoscloud-push:v3.10@aar
+###### cn.leancloud.android:avoscloud-sdk:v3.11
+###### cn.leancloud.android:avoscloud-push:v3.11@aar
 ###### cn.leancloud.android:Java-WebSocket:1.2.0-leancloud
-###### cn.leancloud.android:avoscloud-statistics:v3.10@aar
+###### cn.leancloud.android:avoscloud-statistics:v3.11@aar
 ```
 
 ```
