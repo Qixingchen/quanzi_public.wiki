@@ -11,7 +11,7 @@
 ####储存权限
 您不赋予储存权限后<br \>
 将无法储存图片。<br \>
-拍摄照片功能将继续可用，不过您系统的相机必须支持 [内容提供器](http://developer.android.com/reference/android/content/ContentProvider.html)，否则无法拍摄并可能导致相机应用闪退。<br \>
+拍摄照片功能将继续可用，不过您系统的相机必须支持[内容提供器](http://developer.android.com/reference/android/content/ContentProvider.html)，否则无法拍摄并可能导致相机应用闪退。<br \>
 图片分享功能将继续可用，但部分早期应用可能不支持内容提供器，这些应用可能会不响应您的操作甚至闪退。
 
 
@@ -23,13 +23,13 @@
 用于访问网路（例如登陆，拉取动态，聊天等）
 
 ### android.permission.WRITE_EXTERNAL_STORAGE 写入外置储存卡
-写入的文件都将放置在应用的缓存目录,不会污染您的外置储存空间<br \>
+写入的文件都将放置在应用的缓存目录,**不会污染您的外置储存空间**<br \>
 （所有系统）储存您选中的图片<br \>
-（Android 6.0 可选)） 储存拍照时的临时文件,储存图片分享时的临时文件
+（Android 6.0 可选） 储存拍照时的临时文件,储存图片分享时的临时文件
 
 ### android.permission.READ_EXTERNAL_STORAGE 读取外置储存卡
-读取选择拍照后的结果
-我们不会读取您的其他文件。
+读取选择拍照后的结果<br \>
+**我们不会读取您的其他文件。**
 
 ### android.permission.STORAGE 储存
 管理以上文件
