@@ -11,6 +11,7 @@
 ###### com.android.support:design:23.1.1
 ###### com.android.support:support-annotations:23.1.1
 ###### com.android.support:percent:23.1.1
+###### com.android.support:customtabs:23.1.1
 ###### com.google.android.gms:play-services-gcm:8.3.0
 
 ```
