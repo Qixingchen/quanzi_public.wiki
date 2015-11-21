@@ -2,7 +2,7 @@
 
 >All right reserved
 
-###### ic_ch_scan_barcodes_48px.svg
+###### ic_ch_scan_barcodes_48px.svg -> ic_scan_barcodes_24dp.xml
 ```
 萌萌的小雅酱
 http://coolapk.com/u/436688
