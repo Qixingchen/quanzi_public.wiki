@@ -113,11 +113,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ```
-
-###### cn.leancloud.android:avoscloud-sdk:v3.11
-###### cn.leancloud.android:avoscloud-push:v3.11@aar
-###### cn.leancloud.android:Java-WebSocket:1.2.0-leancloud
-###### cn.leancloud.android:avoscloud-statistics:v3.11@aar
+###### cn.leancloud.android:avoscloud-sdk:v3.12
+###### cn.leancloud.android:avoscloud-push:v3.12@aar
+###### cn.leancloud.android:avoscloud-statistics:v3.12@aar
+###### cn.leancloud.android:Java-WebSocket:1.3.1-leancloud
 ```
 
 ```
