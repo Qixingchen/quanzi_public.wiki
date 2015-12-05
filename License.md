@@ -40,7 +40,7 @@ The only thing we ask is that you not re-sell the icons themselves.
 ###### com.android.support:percent:23.1.1
 ###### com.android.support:customtabs:23.1.1
 ###### com.google.android.gms:play-services-gcm:8.3.0
-
+###### com.android.support:multidex:1.0.1
 ```
 /*
  * Copyright (C) 2011 The Android Open Source Project
