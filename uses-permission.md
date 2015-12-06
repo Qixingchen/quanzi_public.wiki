@@ -1,6 +1,6 @@
 ## Android 6.0 Marshmallow 或以上系统说明
 本应用支持运行时授权，所有权限将在必须使用时向您申请权限。<br \>
-我们申请的权限有4种，详细作用请看下文 [应用权限说明](https://github.com/Qixingchen/quanzi_public/wiki/uses-permission#uses-permission-%E5%BA%94%E7%94%A8%E6%9D%83%E9%99%90%E8%AF%B4%E6%98%8E)<br \>
+我们申请的权限有5种，详细作用请看下文 [应用权限说明](https://github.com/Qixingchen/quanzi_public/wiki/uses-permission#uses-permission-%E5%BA%94%E7%94%A8%E6%9D%83%E9%99%90%E8%AF%B4%E6%98%8E)<br \>
 如您不赋予权限，部分功能可能收到限制，但不妨碍您继续使用应用：
 #### 通讯录权限：
 您不赋予通讯录权限后，依旧可以手动输入对方手机号来邀请。但无法获得输入提示。
@@ -8,12 +8,14 @@
 您不赋予位置权限后，我们将使用百度IP定位来确认您所在的城市，具体参看[读取近似位置](https://github.com/Qixingchen/quanzi_public/wiki/uses-permission#androidpermissionaccess_coarse_location-%E8%AF%BB%E5%8F%96%E8%BF%91%E4%BC%BC%E4%BD%8D%E7%BD%AE)
 #### 录音权限
 您不赋予录音权限后，将无法发送语音聊天
-####储存权限
+#### 储存权限
 您不赋予储存权限后<br \>
 将无法储存图片。<br \>
 拍摄照片功能将继续可用，不过您系统的相机必须支持[内容提供器](http://developer.android.com/reference/android/content/ContentProvider.html)，否则无法拍摄并可能导致相机应用闪退。<br \>
 图片分享功能将继续可用，但部分早期应用可能不支持内容提供器，这些应用可能会不响应您的操作甚至闪退。
-
+#### 相机权限
+您的设备未安装[条码扫描器](https://play.google.com/store/apps/details?id=com.google.zxing.client.android)并且您也不授予相机权限后<br \>
+您将无法使用扫码加群功能。
 
 
 
@@ -57,3 +59,6 @@
 
 ### android.permission.VIBRATE 控制震动
 用于发送语音聊天时，按下录音按钮的提示
+
+### android.permission.CAMERA 访问相机
+用于在您未安装[条码扫描器](https://play.google.com/store/apps/details?id=com.google.zxing.client.android)时，使用扫码加群等功能。
