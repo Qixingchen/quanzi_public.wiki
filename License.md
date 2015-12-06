@@ -241,6 +241,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
+###### com.journeyapps:zxing-android-embedded:3.0.3@aar
+###### com.google.zxing:core:3.2.0
+```
+Apache License 2.0
+```
+
 ### Thanks
 
 ###### com.squareup.leakcanary:leakcanary-android:1.3.1
