@@ -1,4 +1,5 @@
 ## Android 6.0 Marshmallow 或以上系统说明
+### Android Marshmallow 及以上系统要求的权限
 本应用支持运行时授权，所有权限将在必须使用时向您申请权限。<br \>
 我们申请的权限有4种，详细作用请看下文 [应用权限说明](https://github.com/Qixingchen/quanzi_public/wiki/uses-permission#uses-permission-%E5%BA%94%E7%94%A8%E6%9D%83%E9%99%90%E8%AF%B4%E6%98%8E)<br \>
 如您不赋予权限，部分功能可能收到限制，但不妨碍您继续使用应用：
