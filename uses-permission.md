@@ -1,4 +1,4 @@
-## Android 6.0 Marshmallow 或以上系统说明
+## Android 6.0 Marshmallow SDK v23 或以上系统说明
 ### Android Marshmallow 及以上系统要求的权限
 本应用支持运行时授权，所有权限将在必须使用时向您申请权限。<br \>
 我们申请的权限有4种，详细作用请看下文 [应用权限说明](https://github.com/Qixingchen/quanzi_public/wiki/uses-permission#uses-permission-%E5%BA%94%E7%94%A8%E6%9D%83%E9%99%90%E8%AF%B4%E6%98%8E)<br \>
@@ -19,7 +19,10 @@
 由于 Android Marshmallow 权限系统更改，使用相机权限将导致无法从系统相机获取图像。<br \>
 如果您需要使用扫码加群等功能，您需要安装[条码扫描器](https://play.google.com/store/apps/details?id=com.google.zxing.client.android)
 
-
+## Android 4.2~4.3 Jelly_Bean SDK v17~18 系统说明
+### Android Jelly_Bean 系统要求的权限
+#### 外置储存区读写权限
+用于向cache文件夹写入应用的缓存,例如录音文件,分享的图片等
 
 ## uses-permission 应用权限说明
 
@@ -29,7 +32,7 @@
 ### android.permission.WRITE_EXTERNAL_STORAGE 写入外置储存卡
 写入的文件都将放置在应用的缓存目录,**不会污染您的外置储存空间**<br \>
 （所有系统）储存您选中的图片<br \>
-（Android 6.0 可选） 储存拍照时的临时文件,储存图片分享时的临时文件
+（Android 4.2~4.3） 储存拍照时的临时文件,储存图片分享时的临时文件,储存录音的临时文件等
 
 ### android.permission.READ_EXTERNAL_STORAGE 读取外置储存卡
 读取选择拍照后的结果<br \>
