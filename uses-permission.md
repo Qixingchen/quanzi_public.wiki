@@ -12,8 +12,6 @@
 #### 储存权限
 您不赋予储存权限后<br \>
 将无法储存图片。<br \>
-拍摄照片功能将继续可用，不过您系统的相机必须支持[内容提供器](http://developer.android.com/reference/android/content/ContentProvider.html)，否则无法拍摄并可能导致相机应用闪退。<br \>
-图片分享功能将继续可用，但部分早期应用可能不支持内容提供器，这些应用可能会不响应您的操作甚至闪退。
 ### Android Marshmallow 及以上系统不要求的权限
 #### 相机权限
 由于 Android Marshmallow 权限系统更改，使用相机权限将导致无法从系统相机获取图像。<br \>
@@ -22,7 +20,7 @@
 ## Android 4.2~4.3 Jelly_Bean SDK v17~18 系统说明
 ### Android Jelly_Bean 系统要求的权限
 #### 外置储存区读写权限
-用于向cache文件夹写入应用的缓存,例如录音文件,分享的图片等
+用于向cache文件夹写入和读取应用的缓存,例如录音文件,分享的图片等
 
 ## uses-permission 应用权限说明
 
@@ -35,11 +33,10 @@
 （Android 4.2~4.3） 储存拍照时的临时文件,储存图片分享时的临时文件,储存录音的临时文件等
 
 ### android.permission.READ_EXTERNAL_STORAGE 读取外置储存卡
-读取选择拍照后的结果<br \>
-**我们不会读取您的其他文件。**
-
-### android.permission.STORAGE 储存
-管理以上文件
+**此权限仅在 Android 4.2~4.3 Jelly_Bean SDK v17~18 系统上申请**<br \>
+读取应用写入外置空间的缓存数据<br \>
+**低于 Android 5.0 Lollipop sdk21的系统由 WRITE_EXTERNAL_STORAGE 授予的读取权限**<br \>
+用于在您选择使用应用自带的图片选择器进行多选时的照片获取
 
 ### android.permission.ACCESS_NETWORK_STATE 读取网络状态
 判断您的网络状态
