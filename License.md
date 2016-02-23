@@ -59,7 +59,7 @@ The only thing we ask is that you not re-sell the icons themselves.
  */
 ```
 
-###### com.google.code.gson:gson:2.4
+###### com.google.code.gson:gson:2.6.1
 
 ```
 Copyright 2008 Google Inc. 
@@ -94,16 +94,16 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ```
-###### cn.leancloud.android:avoscloud-sdk:v3.12
-###### cn.leancloud.android:avoscloud-push:v3.12@aar
-###### cn.leancloud.android:avoscloud-statistics:v3.12@aar
+###### cn.leancloud.android:avoscloud-sdk:v3.13.4
+###### cn.leancloud.android:avoscloud-push:v3.13.4@aar
+###### cn.leancloud.android:avoscloud-statistics:v3.13.4@aar
 ###### cn.leancloud.android:Java-WebSocket:1.3.1-leancloud
 ```
 
 ```
 
 
-###### com.facebook.stetho:stetho:1.2.0
+###### com.facebook.stetho:stetho:1.3.0
 
 ```
 BSD License
@@ -179,8 +179,8 @@ limitations under the License.
 
 ```
 
-###### io.reactivex:rxandroid:1.0.1
-###### io.reactivex:rxjava:1.0.14
+###### io.reactivex:rxandroid:1.1.0
+###### io.reactivex:rxjava:1.1.1
 ```
 Copyright 2013 Netflix, Inc.
 
@@ -241,8 +241,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-###### com.journeyapps:zxing-android-embedded:3.0.3@aar
-###### com.google.zxing:core:3.2.0
+###### com.journeyapps:zxing-android-embedded:3.2.0@aar
+###### com.google.zxing:core:3.2.1
 ```
 Apache License 2.0
 ```
