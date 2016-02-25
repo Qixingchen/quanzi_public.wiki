@@ -30,15 +30,15 @@ We'd love attribution in your app's about screen, but it's not required.
 The only thing we ask is that you not re-sell the icons themselves.
 ```
 
-###### com.android.support:support-v4:23.1.1
-###### com.android.support:preference-v7:23.1.1
-###### com.android.support:appcompat-v7:23.1.1
-###### com.android.support:recyclerview-v7:23.1.1
-###### com.android.support:cardview-v7:23.1.1
-###### com.android.support:design:23.1.1
-###### com.android.support:support-annotations:23.1.1
-###### com.android.support:percent:23.1.1
-###### com.android.support:customtabs:23.1.1
+###### com.android.support:support-v4:23.2.0
+###### com.android.support:preference-v7:23.2.0
+###### com.android.support:appcompat-v7:23.2.0
+###### com.android.support:recyclerview-v7:23.2.0
+###### com.android.support:cardview-v7:23.2.0
+###### com.android.support:design:23.2.0
+###### com.android.support:support-annotations:23.2.0
+###### com.android.support:percent:23.2.0
+###### com.android.support:customtabs:23.2.0
 ###### com.google.android.gms:play-services-gcm:8.3.0
 ###### com.android.support:multidex:1.0.1
 ```
